@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aidan Robinson | Smart Airflow Fan</title>
+  <meta name="description" content="Smart Airflow Fan: a low-cost window exhaust fan for heat-resilient homes in the Okanagan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Aidan Robinson</a>
+    <ul>
+      <li><a class="tab" href="index.html">About Me</a></li>
+      <li><a class="tab active" href="project.html">Smart Airflow Fan</a></li>
+      <li><a class="tab" href="reflection.html">Reflection</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="banner">
+  <div class="banner-inner">
+    <p class="kicker">Design project &middot; APSC 169 &middot; Fall 2026</p>
+    <h1>Smart Airflow Fan</h1>
+    <p class="lead">A low-cost, window-mounted exhaust fan that keeps low-income homes in the Okanagan safer during heat waves.</p>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section>
+  <div class="wrap split">
+    <figure class="flush">
+      <img src="images/fan-turntable.gif" alt="Rotating 3D model of the Smart Airflow Fan parts">
+      <figcaption>The Smart Airflow Fan model, rotating. The four rotors, divided ice tray and drip plates are laid out as they were sent to the 3D printer.</figcaption>
+    </figure>
+    <div>
+      <h2>The result</h2>
+      <p>A thermostat-controlled, four-fan window unit, designed for under $150 and under 25 W, taken from hand sketch to two CAD prototypes and a 52-part 3D print.</p>
+      <p style="color:var(--muted);font-size:0.95rem">Sustainable Engineering Design at UBC Okanagan. Team F2: Maxime Bonneau, Ethan Fang, Jerry Wang, Aiden Matthews and Aidan Robinson.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== JOURNEY ===== -->
+<section class="alt">
+  <div class="wrap">
+    <h2>The design journey at a glance</h2>
+    <figure class="flush plain">
+      <img src="images/design-timeline.png" alt="Timeline of seven project steps from September to December">
+      <figcaption>Seven steps from September to December. Peach marks the three prototypes.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== 1. PROBLEM ===== -->
+<section>
+  <div class="wrap">
+    <div class="narrow">
+      <h2><span class="step-num">1</span>The problem</h2>
+      <p>During the 2021 BC heat dome, 98% of the 619 heat-related deaths happened indoors. Low-income households were 2.4 times more likely to die than the general public, often because air conditioning was too expensive to buy or run.</p>
+      <p><strong>Our goal:</strong> design an affordable device that keeps a home under 26 &deg;C on a 40 &deg;C day, without straining the power grid.</p>
+    </div>
+    <figure>
+      <img src="images/design-specs.png" alt="Five design requirements: under $150, at most 26 degrees indoors, under 1 square metre, under 45 degrees surface temperature, 120 volt power">
+      <figcaption>The five requirements every idea had to meet. Each comes from evidence: 26 &deg;C is where BC Coroners Service data shows heat risk rising sharply, and the $150 cap reflects that 18% of low-income Canadian households already keep their homes at unsafe temperatures to save money.</figcaption>
+    </figure>
+    <p class="role"><strong>My role:</strong> I researched the background on how extreme heat harms communities and infrastructure, and I wrote our five design specifications and how each one is justified.</p>
+  </div>
+</section>
+
+<!-- ===== 2. STAKEHOLDERS ===== -->
+<section class="alt">
+  <div class="wrap split">
+    <div>
+      <h2><span class="step-num">2</span>Who it's for</h2>
+      <p>A fan only helps if people can install it and keep using it. I mapped six stakeholder groups by their power, legitimacy and urgency.</p>
+      <p>Landlords came out as the primary stakeholder because they control what goes into a building. Low-income households have the most urgent need but the least power, so the design must be cheap, portable and need no permanent installation.</p>
+      <p class="role"><strong>My role:</strong> stakeholder identification and the salience model.</p>
+    </div>
+    <figure class="flush">
+      <img src="images/stakeholder-salience.png" alt="Venn diagram of stakeholders by power, legitimacy and urgency">
+      <figcaption>Stakeholder salience model. The overlap of all three circles is the primary stakeholder group.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== 3. IDEAS ===== -->
+<section>
+  <div class="wrap">
+    <div class="narrow">
+      <h2><span class="step-num">3</span>From 22 ideas to one</h2>
+      <p>Our team ran two rounds of C-sketch. Each person sketched an idea for two minutes and passed it on, so everyone added to everyone's idea. A brainstorm from new angles followed. That gave us 22 ideas in five themes: airflow, insulation, direct cooling, housing and other.</p>
+      <p>I shortlisted six, wrote up each one, and compared them against our five requirements. The team then scored the top three in a weighted decision matrix, and the window exhaust fan ranked first.</p>
+    </div>
+    <figure class="plain">
+      <img src="images/idea-funnel.png" alt="Funnel: 22 ideas, 6 shortlisted, 3 scored, 2 tested, 1 chosen">
+      <figcaption>How the ideas were narrowed. Every cut was made against the same five requirements.</figcaption>
+    </figure>
+    <div class="cols-3">
+      <figure>
+        <a href="images/c-sketch-round1.jpg" target="_blank"><img src="images/c-sketch-round1.jpg" alt="Hand-drawn C-sketch of a house with cooling features"></a>
+        <figcaption>Round 1 C-sketch. Several of us drew on each idea, adding a reflective roof, roof fans and a cool-air intake.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/c-sketch-thermal-roof.jpg" target="_blank"><img src="images/c-sketch-thermal-roof.jpg" alt="Hand-drawn sketch of thermal facade roofing"></a>
+        <figcaption>Thermal fa&ccedil;ade roofing sketch. Its "smart fan in air intake" note pointed toward the exhaust fan.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/exhaust-fan-concept-sketch.jpg" target="_blank"><img src="images/exhaust-fan-concept-sketch.jpg" alt="Hand-drawn concept sketch of the window exhaust fan"></a>
+        <figcaption>First concept sketch of the window exhaust fan: two fans, a thermostat and adjustable sides to fit any window.</figcaption>
+      </figure>
+    </div>
+    <p class="role"><strong>My role:</strong> led idea generation with the team, and wrote the longlist, shortlist and specification comparison. Three of the ideas were mine: the window exhaust fan, which became our final design; the traditional Persian windcatcher (Badgir), which finished second; and the honeycomb terracotta cooler, which made the top three.</p>
+  </div>
+</section>
+
+<!-- ===== 4. WHY THE FAN WON ===== -->
+<section class="alt">
+  <div class="wrap">
+    <div class="narrow">
+      <h2><span class="step-num">4</span>Why the exhaust fan won</h2>
+      <p>We stress-tested the decision by changing what mattered most. The exhaust fan stayed on top in three of four scenarios. The windcatcher only won when energy use was weighted at 45%, because it needs no electricity.</p>
+    </div>
+    <figure>
+      <img src="images/sensitivity-analysis.png" alt="Bar charts of weighted scores for three solutions in four scenarios">
+      <figcaption>Weighted decision matrix scores out of 100 in four weighting scenarios. Peach is the chosen design.</figcaption>
+    </figure>
+    <details>
+      <summary>How the scores work</summary>
+      <p>Each criterion was scored from 0 to 100 between a worst and best value, for example $500 to $50 for unit cost and 300 W to 0 W for energy. Scores were then weighted: cooling 30%, cost 20%, energy 15%, installation 15%, maintenance 10% and durability 10%.</p>
+      <p style="margin:0">Baseline totals: exhaust fan 71.7, windcatcher 68.6, honeycomb terracotta cooler 49.7.</p>
+    </details>
+    <div class="split wide-left" style="margin-top:2rem">
+      <div>
+        <p>In preliminary testing, I compared the fan with the runner-up, a heat-resistant glass insert. The fan won on three points: it is cheaper, it is more durable to store and move, and it turns itself on and off.</p>
+        <p class="role"><strong>My role:</strong> preliminary testing of the top two solutions and the justification for choosing the fan. While writing it up, I added a reversible airflow mode with an ice tray, so the unit can also blow chilled air into a small room.</p>
+      </div>
+      <figure class="flush">
+        <a href="images/glass-insert-sketch.jpg" target="_blank"><img src="images/glass-insert-sketch.jpg" alt="Hand-drawn sketch of a heat-resistant glass window insert"></a>
+        <figcaption>Runner-up concept: a two-pane, heat-resistant glass insert. It was fragile and needed setting up by hand each time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. HOW IT WORKS / EVOLUTION ===== -->
+<section>
+  <div class="wrap">
+    <div class="narrow">
+      <h2><span class="step-num">5</span>How it works and how it evolved</h2>
+      <p>The fan sits in an upper window, where hot air collects. When the room passes the temperature you set, a thermostat switches on four fans that pull hot air out. Cooler, shaded air flows in through a second open window to replace it.</p>
+    </div>
+    <figure class="plain">
+      <img src="images/how-it-works.png" alt="Diagram of a room: cool air enters a low window, hot air exits through the fan in an upper window">
+      <figcaption>The fan creates negative pressure indoors, which pulls fresh air in through a second window.</figcaption>
+    </figure>
+
+    <h3 style="margin-top:2.5rem">Three prototypes, each testing the riskiest assumption left</h3>
+    <div class="cols-3">
+      <div>
+        <figure>
+          <img src="images/prototype1-blades.jpg" alt="CAD models of a four-blade swept rotor and a three-blade paddle rotor">
+          <figcaption>Prototype 1: four-blade swept rotor (left) and three-blade paddle rotor (right).</figcaption>
+        </figure>
+        <p style="margin-top:0.8rem"><strong>Blades (CAD).</strong> Would the shape move enough air? We compared a quiet four-blade swept rotor with a three-blade paddle rotor that moves more air.</p>
+      </div>
+      <div>
+        <figure>
+          <img src="images/prototype2-cad.jpg" alt="CAD assembly of the fan housing with fans on two shafts and an ice tray">
+          <figcaption>Prototype 2: full CAD assembly with intake and exhaust fans on two shafts and the ice-tray chamber.</figcaption>
+        </figure>
+        <p style="margin-top:0.8rem"><strong>Full unit (CAD).</strong> Would everything fit? We added four fans on two shafts, grilles, a divided ice tray, a drip plate and a sloped cover that keeps water off the wiring.</p>
+      </div>
+      <div>
+        <figure>
+          <img src="images/prototype3-print.jpg" alt="3D printed grey PLA parts of the fan prototype">
+          <figcaption>Prototype 3: the 50% scale PLA print, straight off the build plate.</figcaption>
+        </figure>
+        <p style="margin-top:0.8rem"><strong>3D print.</strong> Could it actually be made? All 52 parts printed at 50% scale in one 5 h 15 min job, using 40 g of PLA for $12. Every measured dimension matched the CAD model to the nearest millimetre.</p>
+      </div>
+    </div>
+    <p class="role"><strong>What the print taught us:</strong> the rotors fused to their support material and could not spin, and PLA softens at about 60 &deg;C, which a sunny window can reach. The next version prints the rotors separately with more clearance, in heat-resistant PETG.</p>
+    <details>
+      <summary>The print file</summary>
+      <figure class="flush plain">
+        <img src="images/print-file-render.png" alt="Render of all printed parts laid out">
+        <figcaption>Render of the print file: housings, rotors, ice tray, drip plates and grilles, laid out for a single print.</figcaption>
+      </figure>
+    </details>
+  </div>
+</section>
+
+<!-- ===== 6. SYSTEM ===== -->
+<section class="alt">
+  <div class="wrap split">
+    <div>
+      <h2><span class="step-num">6</span>Seeing the whole system</h2>
+      <p>A fan doesn't work in isolation. I mapped 16 factors, from outdoor heat and window fit to electricity cost and sleep quality, to see what helps or hurts the fan in a real home.</p>
+      <p>The main balancing loop is simple: hotter room, more fan runtime, more airflow, cooler room. Two reinforcing loops showed the risks. A noisy or unreliable fan gets switched off, and a hot night of bad sleep leaves people too tired to manage cooling the next day. So the final design has to be quiet, reliable and easy to use, not just powerful.</p>
+      <p class="role"><strong>My role:</strong> all of the system analysis: the causal loop diagram, every relationship and polarity, and the loop descriptions.</p>
+    </div>
+    <figure class="flush">
+      <a href="images/causal-loop-diagram.png" target="_blank"><img src="images/causal-loop-diagram.png" alt="Causal loop diagram with balancing and reinforcing loops"></a>
+      <figcaption>Causal loop diagram. B marks a balancing loop and R a reinforcing loop. A + means the two factors move in the same direction, and a &minus; means they move in opposite directions.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== NEXT ===== -->
+<section class="pale">
+  <div class="wrap">
+    <h2>Where it stands and what's next</h2>
+    <div class="cols-2">
+      <div class="card">
+        <h3>Met</h3>
+        <p>Cost under $150, under 25 W from a standard outlet, a footprint under 1 m&sup2;, and accurate, low-cost manufacture.</p>
+      </div>
+      <div class="card">
+        <h3>Next</h3>
+        <p>A full-scale PETG print with free-spinning PP blades and EPDM window seals, then real airflow, noise and temperature-drop tests, then a pilot in Kelowna homes.</p>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem">I also recorded and edited our team's final video presentation.</p>
+  </div>
+</section>
+
+<footer>&copy; 2026 Aidan Robinson</footer>
+
+</body>
+</html>
