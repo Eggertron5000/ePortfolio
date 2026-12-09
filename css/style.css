@@ -175,3 +175,7 @@ footer {
 .split figure.photo-round img, .split figure.cover img { object-fit: cover; }
 .cols-3 figure img { height: 280px; width: 100%; object-fit: contain; background: #fff; }
 .cover img { max-height: 520px; width: 100%; object-fit: cover; }
+
+/* Page-specific banners */
+.banner.about { background-image: url("../images/banner-about.jpg"); }
+.banner.reflect { background-image: url("../images/banner-reflection.jpg"); }
