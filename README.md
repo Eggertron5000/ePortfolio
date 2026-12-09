@@ -18,16 +18,9 @@ Personal ePortfolio of Aidan Robinson, first-year engineering student at UBC Oka
 2. Change the words between the tags, for example between `<p>` and `</p>`. Leave the tags themselves alone.
 3. Click **Commit changes**. The live site updates within a minute or two.
 
-## Adding the reflection video
+## Reflection video
 
-In `reflection.html`, find the comment that starts with `REFLECTION VIDEO`. Replace the line
-`<div class="placeholder">Reflection video coming soon</div>` with:
-
-```html
-<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" title="Reflection video" allowfullscreen></iframe>
-```
-
-`YOUR_VIDEO_ID` is the part after `watch?v=` in the YouTube link. Upload the video as **Unlisted** so it doesn't show up in search.
+The video is `video/reflection.mp4`. To replace it, upload a new file with the same name to the `video` folder.
 
 ## Colours
 
